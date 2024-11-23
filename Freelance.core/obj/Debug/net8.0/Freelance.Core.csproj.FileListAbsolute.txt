@@ -1,0 +1,14 @@
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.csproj.AssemblyReference.cache
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.AssemblyInfoInputs.cache
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.AssemblyInfo.cs
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.csproj.CoreCompileInputs.cache
+D:\VisualProjects\FreelanceSite\Freelance.core\bin\Debug\net8.0\Freelance.Core.deps.json
+D:\VisualProjects\FreelanceSite\Freelance.core\bin\Debug\net8.0\Freelance.Core.runtimeconfig.json
+D:\VisualProjects\FreelanceSite\Freelance.core\bin\Debug\net8.0\Freelance.Core.dll
+D:\VisualProjects\FreelanceSite\Freelance.core\bin\Debug\net8.0\Freelance.Core.pdb
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.dll
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\refint\Freelance.Core.dll
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.pdb
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.genruntimeconfig.cache
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\ref\Freelance.Core.dll

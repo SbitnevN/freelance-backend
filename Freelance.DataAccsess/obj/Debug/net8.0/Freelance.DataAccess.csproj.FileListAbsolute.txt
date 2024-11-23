@@ -1,0 +1,17 @@
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\bin\Debug\net8.0\Freelance.DataAccess.deps.json
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\bin\Debug\net8.0\Freelance.DataAccess.runtimeconfig.json
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\bin\Debug\net8.0\Freelance.DataAccess.dll
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\bin\Debug\net8.0\Freelance.DataAccess.pdb
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\bin\Debug\net8.0\Freelance.Core.dll
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\bin\Debug\net8.0\Freelance.Core.pdb
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.csproj.AssemblyReference.cache
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.AssemblyInfoInputs.cache
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.AssemblyInfo.cs
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.csproj.CoreCompileInputs.cache
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelanc.7AD5A756.Up2Date
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.dll
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\refint\Freelance.DataAccess.dll
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.pdb
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\Freelance.DataAccess.genruntimeconfig.cache
+D:\VisualProjects\FreelanceSite\Freelance.DataAccsess\obj\Debug\net8.0\ref\Freelance.DataAccess.dll

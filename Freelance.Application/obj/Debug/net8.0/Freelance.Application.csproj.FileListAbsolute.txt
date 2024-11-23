@@ -1,0 +1,15 @@
+D:\VisualProjects\FreelanceSite\Freelance.Application\bin\Debug\net8.0\Freelance.Application.deps.json
+D:\VisualProjects\FreelanceSite\Freelance.Application\bin\Debug\net8.0\Freelance.Application.dll
+D:\VisualProjects\FreelanceSite\Freelance.Application\bin\Debug\net8.0\Freelance.Application.pdb
+D:\VisualProjects\FreelanceSite\Freelance.Application\bin\Debug\net8.0\Freelance.Core.dll
+D:\VisualProjects\FreelanceSite\Freelance.Application\bin\Debug\net8.0\Freelance.Core.pdb
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.csproj.AssemblyReference.cache
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.AssemblyInfoInputs.cache
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.AssemblyInfo.cs
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.csproj.CoreCompileInputs.cache
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelanc.D56B8872.Up2Date
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.dll
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\refint\Freelance.Application.dll
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.pdb
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\ref\Freelance.Application.dll

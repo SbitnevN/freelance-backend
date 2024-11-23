@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VisualProjects\\FreelanceSite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancesite\\freelance.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|solutionrelative:freelance.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.Core.csproj|d:\\visualprojects\\freelancesite\\freelance.core\\abstraction\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.dataaccsess\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|solutionrelative:freelance.dataaccsess\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancesite\\freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancesite\\freelance.api\\contracts\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.dataaccsess\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|solutionrelative:freelance.dataaccsess\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancesite\\freelance.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.core\\abstraction\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|solutionrelative:freelance.core\\abstraction\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A459AC-9C16-464F-88F0-C319A23499EC}|Freelance.Application\\Freelance.Application.csproj|d:\\visualprojects\\freelancesite\\freelance.application\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A459AC-9C16-464F-88F0-C319A23499EC}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancesite\\freelance.dataaccsess\\migrations\\20241122170925_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccsess\\migrations\\20241122170925_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.dataaccsess\\freelancedatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|solutionrelative:freelance.dataaccsess\\freelancedatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancesite\\freelance.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.dataaccsess\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D7C620-CD98-41B1-AFBE-8BD80A7AD5CD}|Freelance.DataAccsess\\Freelance.DataAccsess.csproj|solutionrelative:freelance.dataaccsess\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancesite\\freelance.api\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{180661C2-778A-4295-91C0-89D36C29C699}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.core\\freelance.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|solutionrelative:freelance.core\\freelance.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|D:\\VisualProjects\\FreelanceSite\\freelance.core\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8D2020-F00B-456C-B904-A07F026F94BF}|Freelance.core\\Freelance.core.csproj|solutionrelative:freelance.core\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwCsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:44:26.073Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRequest.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Contracts\\UserRequest.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserRequest.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Contracts\\UserRequest.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\UserRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T17:19:41.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Entities\\UserEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccsess\\Entities\\UserEntity.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Entities\\UserEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccsess\\Entities\\UserEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T13:52:18.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUsersService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Abstraction\\IUsersService.cs",
+              "RelativeDocumentMoniker": "Freelance.core\\Abstraction\\IUsersService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Abstraction\\IUsersService.cs",
+              "RelativeToolTip": "Freelance.core\\Abstraction\\IUsersService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:37:54.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUsersRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Abstraction\\IUsersRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.core\\Abstraction\\IUsersRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Abstraction\\IUsersRepository.cs",
+              "RelativeToolTip": "Freelance.core\\Abstraction\\IUsersRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T14:36:10.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Contracts\\UserResponse.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserResponse.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Contracts\\UserResponse.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\UserResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:46:50.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Freelance.API\\appsettings.Development.json",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\appsettings.Development.json",
+              "RelativeToolTip": "Freelance.API\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-22T13:42:39.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Freelance.core\\Models\\User.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Models\\User.cs",
+              "RelativeToolTip": "Freelance.core\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T12:37:31.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.Application\\Services\\UsersService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\UsersService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.Application\\Services\\UsersService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\UsersService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:33:54.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccsess\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccsess\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T13:56:13.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20241122170925_initial.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Migrations\\20241122170925_initial.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccsess\\Migrations\\20241122170925_initial.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Migrations\\20241122170925_initial.cs",
+              "RelativeToolTip": "Freelance.DataAccsess\\Migrations\\20241122170925_initial.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T17:10:01.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FreelanceDatabaseContext.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\FreelanceDatabaseContext.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccsess\\FreelanceDatabaseContext.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\FreelanceDatabaseContext.cs",
+              "RelativeToolTip": "Freelance.DataAccsess\\FreelanceDatabaseContext.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwBYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T13:45:50.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\WeatherForecast.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\WeatherForecast.cs",
+              "RelativeToolTip": "Freelance.API\\WeatherForecast.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T16:41:32.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Freelance.Core.csproj",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Freelance.Core.csproj",
+              "RelativeDocumentMoniker": "Freelance.core\\Freelance.Core.csproj",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Freelance.Core.csproj",
+              "RelativeToolTip": "Freelance.core\\Freelance.Core.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-20T14:19:03.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsersRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Repositories\\UsersRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccsess\\Repositories\\UsersRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Repositories\\UsersRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccsess\\Repositories\\UsersRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T14:09:47.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Program.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Program.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\Program.cs",
+              "RelativeToolTip": "Freelance.API\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T11:58:05.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\docker-compose.yml",
+              "RelativeDocumentMoniker": "Freelance.API\\docker-compose.yml",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.API\\docker-compose.yml",
+              "RelativeToolTip": "Freelance.API\\docker-compose.yml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAkAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2024-11-22T16:21:57.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Resume.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Models\\Resume.cs",
+              "RelativeDocumentMoniker": "Freelance.core\\Models\\Resume.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceSite\\Freelance.core\\Models\\Resume.cs",
+              "RelativeToolTip": "Freelance.core\\Models\\Resume.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T13:05:30.515Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
