@@ -12,3 +12,4 @@ D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\refint\Freelance
 D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.pdb
 D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.genruntimeconfig.cache
 D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\ref\Freelance.Core.dll
+D:\VisualProjects\FreelanceSite\Freelance.core\obj\Debug\net8.0\Freelance.Core.sourcelink.json

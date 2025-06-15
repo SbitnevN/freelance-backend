@@ -139,3 +139,4 @@ D:\VisualProjects\FreelanceSite\Freelance.API\bin\Debug\net8.0\Freelance.Applica
 D:\VisualProjects\FreelanceSite\Freelance.API\bin\Debug\net8.0\Freelance.DataAccess.dll
 D:\VisualProjects\FreelanceSite\Freelance.API\bin\Debug\net8.0\Freelance.Application.pdb
 D:\VisualProjects\FreelanceSite\Freelance.API\bin\Debug\net8.0\Freelance.DataAccess.pdb
+D:\VisualProjects\FreelanceSite\Freelance.API\obj\Debug\net8.0\Freelance.API.sourcelink.json

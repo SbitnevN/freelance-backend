@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Freelance.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7293e69ee270879e1d504a6af0ada5be30567b6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+586e1fb28d337d8c2639b6ae168d98d42d00e5a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Freelance.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Freelance.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

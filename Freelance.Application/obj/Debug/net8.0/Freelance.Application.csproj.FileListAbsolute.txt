@@ -13,3 +13,4 @@ D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance
 D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\refint\Freelance.Application.dll
 D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.pdb
 D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\ref\Freelance.Application.dll
+D:\VisualProjects\FreelanceSite\Freelance.Application\obj\Debug\net8.0\Freelance.Application.sourcelink.json

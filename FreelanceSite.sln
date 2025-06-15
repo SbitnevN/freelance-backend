@@ -12,7 +12,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Freelance.Core", "Freelance
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Freelance.Application", "Freelance.Application\Freelance.Application.csproj", "{39A459AC-9C16-464F-88F0-C319A23499EC}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Freelance.DataAccess", "Freelance.DataAccess\Freelance.DataAccess.csproj", "{99177FC7-7396-4DC6-9356-6F7B347CBFD6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Freelance.DataAccess", "Freelance.DataAccess\Freelance.DataAccess.csproj", "{C1925995-455F-4146-B6C4-811D438D19D7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -32,10 +32,10 @@ Global
 		{39A459AC-9C16-464F-88F0-C319A23499EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{39A459AC-9C16-464F-88F0-C319A23499EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{39A459AC-9C16-464F-88F0-C319A23499EC}.Release|Any CPU.Build.0 = Release|Any CPU
-		{99177FC7-7396-4DC6-9356-6F7B347CBFD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{99177FC7-7396-4DC6-9356-6F7B347CBFD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{99177FC7-7396-4DC6-9356-6F7B347CBFD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{99177FC7-7396-4DC6-9356-6F7B347CBFD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1925995-455F-4146-B6C4-811D438D19D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1925995-455F-4146-B6C4-811D438D19D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1925995-455F-4146-B6C4-811D438D19D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1925995-455F-4146-B6C4-811D438D19D7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

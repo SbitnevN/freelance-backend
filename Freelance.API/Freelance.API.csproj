@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Freelance.Application\Freelance.Application.csproj" />
+    <ProjectReference Include="..\Freelance.DataAccess\Freelance.DataAccess.csproj" />
     <ProjectReference Include="..\Freelance.DataAccsess\Freelance.DataAccess.csproj" />
   </ItemGroup>
 

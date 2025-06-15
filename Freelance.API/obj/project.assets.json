@@ -1097,11 +1097,6 @@
       "Freelance.DataAccess/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Freelance.Core": "1.0.0",
-          "Microsoft.EntityFrameworkCore": "9.0.0",
-          "Npgsql.EntityFrameworkCore.PostgreSQL": "9.0.1"
-        },
         "compile": {
           "bin/placeholder/Freelance.DataAccess.dll": {}
         },
@@ -3397,8 +3392,8 @@
     },
     "Freelance.DataAccess/1.0.0": {
       "type": "project",
-      "path": "../Freelance.DataAccsess/Freelance.DataAccess.csproj",
-      "msbuildProject": "../Freelance.DataAccsess/Freelance.DataAccess.csproj"
+      "path": "../Freelance.DataAccess/Freelance.DataAccess.csproj",
+      "msbuildProject": "../Freelance.DataAccess/Freelance.DataAccess.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -3438,6 +3433,9 @@
           "projectReferences": {
             "D:\\VisualProjects\\FreelanceSite\\Freelance.Application\\Freelance.Application.csproj": {
               "projectPath": "D:\\VisualProjects\\FreelanceSite\\Freelance.Application\\Freelance.Application.csproj"
+            },
+            "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccess\\Freelance.DataAccess.csproj": {
+              "projectPath": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccess\\Freelance.DataAccess.csproj"
             },
             "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Freelance.DataAccess.csproj": {
               "projectPath": "D:\\VisualProjects\\FreelanceSite\\Freelance.DataAccsess\\Freelance.DataAccess.csproj"
