@@ -13,10 +13,5 @@
 
         public string Path { get; private set; } = string.Empty;
 
-        public static ClientFile Create(Guid id, string path)
-        {
-            return new ClientFile(id, path);
-        }
-
     }
 }

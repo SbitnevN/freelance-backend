@@ -1,0 +1,924 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VKI\\Altushka\\FreelanceBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\contracts\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\contracts\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\configurations\\messageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\messageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\freelance.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\freelance.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.application\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\entities\\messageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\messageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\freelancedatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\freelancedatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.application\\services\\authorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\authorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\utils\\clientfiletool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\utils\\clientfiletool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\entities\\photofileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\photofileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\entities\\clientfileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\clientfileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\configurations\\photofileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\photofileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\factories\\userfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\factories\\userfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\factories\\authenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\factories\\authenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\\u0441onstants\\fileconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\\u0441onstants\\fileconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\\u0441onstants\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\\u0441onstants\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\freelance.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\freelance.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\repositories\\resumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\resumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\repositories\\photorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\photorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\entities\\sessionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\sessionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\utils\\encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\utils\\encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\models\\clientfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\clientfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\models\\authenticationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\authenticationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iuserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iresumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iresumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iphotorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iphotorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iauthorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iauthorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.core\\abstraction\\iauthenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iauthenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.api\\contracts\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\entities\\resumefileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\resumefileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\vki\\altushka\\freelancebackend\\freelance.dataaccess\\configurations\\resumefileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\resumefileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1764826528:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\MessageController.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:14:48.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Program.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Program.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Program.cs",
+              "RelativeToolTip": "Freelance.API\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Hubs\\ChatHub.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "Freelance.API\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:39:21.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\UserResponse.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserResponse.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\UserResponse.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\docker-compose.yml",
+              "RelativeDocumentMoniker": "Freelance.API\\docker-compose.yml",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\docker-compose.yml",
+              "RelativeToolTip": "Freelance.API\\docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-02T18:47:29.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Freelance.API.http",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Freelance.API.http",
+              "RelativeDocumentMoniker": "Freelance.API\\Freelance.API.http",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Freelance.API.http",
+              "RelativeToolTip": "Freelance.API\\Freelance.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-02T18:47:36.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorizationController.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\AuthorizationController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\AuthorizationController.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\AuthorizationController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\AuthorizationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MessageResponse.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\MessageResponse.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\MessageResponse.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\MessageResponse.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\MessageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:37:16.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MessageConfiguration.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\MessageConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\MessageConfiguration.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\MessageConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\MessageConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:24:00.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRequest.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\UserRequest.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserRequest.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\UserRequest.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\UserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthorizationService.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Services\\AuthorizationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\AuthorizationService.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Services\\AuthorizationService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\AuthorizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\AuthenticationService.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAqwJ8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FreelanceDatabaseContext.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\User.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\User.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Freelance.API\\appsettings.json",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\appsettings.json",
+              "RelativeToolTip": "Freelance.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T14:52:09.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\UserService.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PhotoFileEntity.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MessageEntity.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\MessageEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\MessageEntity.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\MessageEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\MessageEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:24:55.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClientFileEntity.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClientFileTool.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Utils\\ClientFileTool.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Utils\\ClientFileTool.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Utils\\ClientFileTool.cs",
+              "RelativeToolTip": "Freelance.Core\\Utils\\ClientFileTool.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwDIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthenticationDataFactory.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Freelance.API\\appsettings.Development.json",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\appsettings.Development.json",
+              "RelativeToolTip": "Freelance.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T14:52:09.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserFactory.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Factories\\UserFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Factories\\UserFactory.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Factories\\UserFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Factories\\UserFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PhotoRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FileConstants.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\FileConstants.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\\u0421onstants\\FileConstants.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\FileConstants.cs",
+              "RelativeToolTip": "Freelance.Core\\\u0421onstants\\FileConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PhotoFileConfiguration.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserConstants.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "RelativeToolTip": "Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SessionRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ResumeRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Freelance.API",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Freelance.API.csproj",
+              "RelativeDocumentMoniker": "Freelance.API\\Freelance.API.csproj",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Freelance.API.csproj",
+              "RelativeToolTip": "Freelance.API\\Freelance.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T14:52:09.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SessionEntity.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Encryption.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Utils\\Encryption.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Utils\\Encryption.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Utils\\Encryption.cs",
+              "RelativeToolTip": "Freelance.Core\\Utils\\Encryption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\Session.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\Session.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ClientFile.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\ClientFile.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\ClientFile.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\ClientFile.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\ClientFile.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuthenticationData.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\AuthenticationData.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\AuthenticationData.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Models\\AuthenticationData.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\AuthenticationData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserService.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserService.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserService.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IUserFactory.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IResumeRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IPhotoRepository.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IAuthorizationService.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IAuthenticationDataFactory.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AuthenticationRequest.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ResumeFileEntity.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SessionConfiguration.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ResumeFileConfiguration.cs",
+              "DocumentMoniker": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "ToolTip": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:52:09.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

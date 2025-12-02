@@ -22,6 +22,35 @@ namespace Freelance.DataAccess.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
+            modelBuilder.Entity("Freelance.DataAccess.Entities.MessageEntity", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("character varying(1000)");
+
+                    b.Property<DateTime>("Time")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid?>("UserId1")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("UserId1");
+
+                    b.ToTable("Messages");
+                });
+
             modelBuilder.Entity("Freelance.DataAccess.Entities.PhotoFileEntity", b =>
                 {
                     b.Property<Guid>("Id")
@@ -115,6 +144,21 @@ namespace Freelance.DataAccess.Migrations
                     b.ToTable("Users");
                 });
 
+            modelBuilder.Entity("Freelance.DataAccess.Entities.MessageEntity", b =>
+                {
+                    b.HasOne("Freelance.DataAccess.Entities.UserEntity", null)
+                        .WithMany("Messages")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Freelance.DataAccess.Entities.UserEntity", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId1");
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("Freelance.DataAccess.Entities.SessionEntity", b =>
                 {
                     b.HasOne("Freelance.DataAccess.Entities.UserEntity", null)
@@ -141,6 +185,8 @@ namespace Freelance.DataAccess.Migrations
 
             modelBuilder.Entity("Freelance.DataAccess.Entities.UserEntity", b =>
                 {
+                    b.Navigation("Messages");
+
                     b.Navigation("Sessions");
                 });
 #pragma warning restore 612, 618

@@ -1,4 +1,4 @@
-﻿using Freelance.Core.Models;
+﻿using Freelance.Core.Сonstants;
 using Freelance.DataAccess.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
@@ -12,15 +12,15 @@ namespace Freelance.DataAccess.Configurations
             builder.HasKey(u => u.Id);
 
             builder.Property(u => u.Name)
-                .HasMaxLength(User.MAX_NAME_LENGHT)
+                .HasMaxLength(UserConstants.MAX_NAME_LENGHT)
                 .HasDefaultValue("Редиска582");
 
             builder.Property(u => u.Description)
-                .HasMaxLength(User.MAX_Description_LENGHT);
+                .HasMaxLength(UserConstants.MAX_Description_LENGHT);
 
             builder.Property(u => u.Login)
                 .IsRequired()
-                .HasMaxLength(User.MAX_NAME_LENGHT);
+                .HasMaxLength(UserConstants.MAX_NAME_LENGHT);
 
             builder.HasIndex(u => u.Login)
                 .IsUnique();
@@ -29,7 +29,7 @@ namespace Freelance.DataAccess.Configurations
                 .IsRequired();
 
             builder.Property(u => u.Description)
-                .HasMaxLength(User.MAX_Description_LENGHT)
+                .HasMaxLength(UserConstants.MAX_Description_LENGHT)
                 .HasDefaultValue(string.Empty);
 
             builder

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bg7gGyovoxoXYxVrWSUgRZIFNAHzG8hNvNMqCz9QSPfOOXAoHD5gfUGQpDXJJVWA/tWBIqMobRFxEAtx4KhykA==",
+  "dgSpecHash": "SdhKKAaCW1Y=",
   "success": true,
-  "projectFilePath": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Freelance.DataAccess.csproj",
+  "projectFilePath": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.DataAccess\\Freelance.DataAccess.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sbitn\\.nuget\\packages\\bouncycastle.cryptography\\2.4.0\\bouncycastle.cryptography.2.4.0.nupkg.sha512",
     "C:\\Users\\sbitn\\.nuget\\packages\\csharpfunctionalextensions\\3.2.0\\csharpfunctionalextensions.3.2.0.nupkg.sha512",

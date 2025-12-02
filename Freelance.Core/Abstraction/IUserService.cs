@@ -9,5 +9,7 @@ namespace Freelance.Core.Abstraction
         Task<Result<Guid>> UpdateUser(User user);
         Task<Result<User>> GetUserBySession(string sessionHash);
         Task<Result<User>> GetUserByLogin(string login);
+        Task<List<User>> GetAllUsers();
+        Task<User?> GetUserById(Guid id);
     }
 }

@@ -3,44 +3,188 @@
   "WorkspaceRootPath": "D:\\VisualProjects\\FreelanceBackend\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\freelancedatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\freelancedatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\\u0441onstants\\fileconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\\u0441onstants\\fileconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\\u0441onstants\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\\u0441onstants\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\entities\\photofileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\photofileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\freelance.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\freelance.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\repositories\\resumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\resumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\repositories\\photorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\photorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\entities\\sessionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\sessionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\entities\\clientfileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\clientfileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\utils\\encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\utils\\encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\utils\\clientfiletool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\utils\\clientfiletool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\models\\clientfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\clientfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\models\\authenticationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\models\\authenticationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\factories\\userfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\factories\\userfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\factories\\authenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\factories\\authenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iuserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iresumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iresumerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iphotorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iphotorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iauthorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iauthorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|d:\\visualprojects\\freelancebackend\\freelance.core\\abstraction\\iauthenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iauthenticationdatafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|d:\\visualprojects\\freelancebackend\\freelance.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|d:\\visualprojects\\freelancebackend\\freelance.application\\services\\authorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\authorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|d:\\visualprojects\\freelancebackend\\freelance.application\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\contracts\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\entities\\resumefileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\entities\\resumefileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE5D1CF2-7D0F-4098-90DE-FCE1792169C6}|Freelance.Application\\Freelance.Application.csproj|solutionrelative:freelance.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.core\\utils\\clientfiletool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\utils\\clientfiletool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\configurations\\resumefileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\resumefileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.core\\\u0441onstants\\fileconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\\u0441onstants\\fileconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|d:\\visualprojects\\freelancebackend\\freelance.dataaccess\\configurations\\photofileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6F6B8E-33A9-4067-9980-A44DA56DC27E}|Freelance.DataAccess\\Freelance.DataAccess.csproj|solutionrelative:freelance.dataaccess\\configurations\\photofileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\contracts\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|D:\\VisualProjects\\FreelanceBackend\\freelance.core\\abstraction\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC9ED00A-1785-4025-9A09-4BB98654887D}|Freelance.Core\\Freelance.Core.csproj|solutionrelative:freelance.core\\abstraction\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|d:\\visualprojects\\freelancebackend\\freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9638093E-E710-45CC-B689-B8C42B17176B}|Freelance.API\\Freelance.API.csproj|solutionrelative:freelance.api\\contracts\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -55,122 +199,114 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Freelance.Core\\Models\\User.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\User.cs",
-              "RelativeToolTip": "Freelance.Core\\Models\\User.cs",
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Freelance.API\\appsettings.Development.json",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\appsettings.Development.json",
+              "RelativeToolTip": "Freelance.API\\appsettings.Development.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T16:22:57.81Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-16T14:43:25.206Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "UserEntity.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\UserEntity.cs",
-              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\UserEntity.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\UserEntity.cs",
-              "RelativeToolTip": "Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Freelance.API\\appsettings.json",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\appsettings.json",
+              "RelativeToolTip": "Freelance.API\\appsettings.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T16:22:41.141Z",
-              "EditorCaption": ""
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-16T14:43:23.892Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UserResponse.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserResponse.cs",
-              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserResponse.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserResponse.cs",
-              "RelativeToolTip": "Freelance.API\\Contracts\\UserResponse.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAUAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T12:35:01.621Z",
-              "EditorCaption": ""
+              "DocumentIndex": 6,
+              "Title": "Freelance.API",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Freelance.API.csproj",
+              "RelativeDocumentMoniker": "Freelance.API\\Freelance.API.csproj",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Freelance.API.csproj",
+              "RelativeToolTip": "Freelance.API\\Freelance.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-22T09:27:55.33Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "UserRequest.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserRequest.cs",
-              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserRequest.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserRequest.cs",
-              "RelativeToolTip": "Freelance.API\\Contracts\\UserRequest.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAOAAAA",
+              "DocumentIndex": 5,
+              "Title": "PhotoFileEntity.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\PhotoFileEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAgAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T12:34:59.658Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-16T15:10:28.295Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserService.cs",
-              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserService.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserService.cs",
-              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserService.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAqAAAA",
+              "Title": "ResumeRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\ResumeRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAhAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T12:23:12.123Z"
+              "WhenOpened": "2024-12-16T15:10:44.85Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
+              "Title": "SessionRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\SessionRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:11:07.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\UserRepository.cs",
               "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\UserRepository.cs",
               "RelativeToolTip": "Freelance.DataAccess\\Repositories\\UserRepository.cs",
-              "ViewState": "AQIAADAAAAAAAAAAAAAUwDQAAAAgAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAfAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T12:20:24.913Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\UserService.cs",
-              "RelativeDocumentMoniker": "Freelance.Application\\Services\\UserService.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\UserService.cs",
-              "RelativeToolTip": "Freelance.Application\\Services\\UserService.cs",
-              "ViewState": "AQIAAEsAAAAAAAAAAAAUwFcAAAANAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T11:37:29.144Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ClientFileTool.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Utils\\ClientFileTool.cs",
-              "RelativeDocumentMoniker": "Freelance.Core\\Utils\\ClientFileTool.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Utils\\ClientFileTool.cs",
-              "RelativeToolTip": "Freelance.Core\\Utils\\ClientFileTool.cs",
-              "ViewState": "AQIAABoAAAAAAAAAAAAiwB4AAAAJAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T11:28:50.506Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-16T15:11:11.61Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\UserController.cs",
-              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\UserController.cs",
-              "RelativeToolTip": "Freelance.API\\Controllers\\UserController.cs",
-              "ViewState": "AQIAACEAAAAAAAAAAAAYwDkAAAANAAAA",
+              "Title": "FreelanceDatabaseContext.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\FreelanceDatabaseContext.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAIwB4AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T11:23:47.413Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-16T15:11:14.721Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
+              "Title": "UserConstants.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "RelativeToolTip": "Freelance.Core\\\u0421onstants\\UserConstants.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:04.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "FileConstants.cs",
               "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\\u0421onstants\\FileConstants.cs",
               "RelativeDocumentMoniker": "Freelance.Core\\\u0421onstants\\FileConstants.cs",
@@ -178,8 +314,439 @@
               "RelativeToolTip": "Freelance.Core\\\u0421onstants\\FileConstants.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAlAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T11:23:45.957Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-16T15:10:01.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PhotoRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Repositories\\PhotoRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:41.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionEntity.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\SessionEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:34.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClientFileEntity.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\ClientFileEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:25.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Encryption.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Utils\\Encryption.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Utils\\Encryption.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Utils\\Encryption.cs",
+              "RelativeToolTip": "Freelance.Core\\Utils\\Encryption.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:57.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientFileTool.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Utils\\ClientFileTool.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Utils\\ClientFileTool.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Utils\\ClientFileTool.cs",
+              "RelativeToolTip": "Freelance.Core\\Utils\\ClientFileTool.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:54.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\User.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\User.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\User.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAUwBQAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:51.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\Session.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\Session.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\Session.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:48.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ClientFile.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\ClientFile.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\ClientFile.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\ClientFile.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\ClientFile.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAUwAIAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:44.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthenticationData.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\AuthenticationData.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Models\\AuthenticationData.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Models\\AuthenticationData.cs",
+              "RelativeToolTip": "Freelance.Core\\Models\\AuthenticationData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:41.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserFactory.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Factories\\UserFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Factories\\UserFactory.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Factories\\UserFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Factories\\UserFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:38.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthenticationDataFactory.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Factories\\AuthenticationDataFactory.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAYwAYAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:34.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserService.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserService.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:30.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:26.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUserFactory.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IUserFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:23.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\ISessionRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:19.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IResumeRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IResumeRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:14.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IPhotoRepository.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IPhotoRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:10.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IAuthorizationService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IAuthorizationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:07.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IAuthenticationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:03.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAuthenticationDataFactory.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "RelativeDocumentMoniker": "Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "RelativeToolTip": "Freelance.Core\\Abstraction\\IAuthenticationDataFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:09:00.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\UserService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\UserService.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAADwv2oAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:56.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAUwJoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:38.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthorizationService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\AuthorizationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\AuthorizationService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\AuthorizationService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\AuthorizationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:52.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Freelance.Application\\Services\\AuthenticationService.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "Freelance.Application\\Services\\AuthenticationService.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwAwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:49.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Program.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Program.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Program.cs",
+              "RelativeToolTip": "Freelance.API\\Program.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAUwDsAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:45.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthenticationRequest.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\AuthenticationRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:18.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\UserEntity.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAUwBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:37.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ResumeFileEntity.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Entities\\ResumeFileEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:31.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAuwDIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:21.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SessionConfiguration.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\SessionConfiguration.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAmwBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:16.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ResumeFileConfiguration.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\ResumeFileConfiguration.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAmwBYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:13.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PhotoFileConfiguration.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "RelativeDocumentMoniker": "Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "RelativeToolTip": "Freelance.DataAccess\\Configurations\\PhotoFileConfiguration.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAmwBYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:10:09.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AuthorizationController.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\AuthorizationController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\AuthorizationController.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\AuthorizationController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\AuthorizationController.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAwwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:35.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Freelance.API\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAIwDcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:31.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserResponse.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserResponse.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserResponse.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\UserResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:27.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UserRequest.cs",
+              "DocumentMoniker": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserRequest.cs",
+              "RelativeDocumentMoniker": "Freelance.API\\Contracts\\UserRequest.cs",
+              "ToolTip": "D:\\VisualProjects\\FreelanceBackend\\Freelance.API\\Contracts\\UserRequest.cs",
+              "RelativeToolTip": "Freelance.API\\Contracts\\UserRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:08:21.503Z"
             }
           ]
         }

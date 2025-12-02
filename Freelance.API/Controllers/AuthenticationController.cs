@@ -12,17 +12,19 @@ namespace Freelance.API.Controllers
     public class AuthenticationController: ControllerBase
     {
         private readonly IAuthenticationService _authenticationService;
+        private readonly IAuthenticationDataFactory _factory;
 
-        public AuthenticationController(IAuthenticationService authenticationService)
+        public AuthenticationController(IAuthenticationService authenticationService, IAuthenticationDataFactory factory)
         {
             _authenticationService = authenticationService;
+            _factory = factory;
         }
 
         [HttpPost]
         public async Task<ActionResult<string>> Authentication(AuthenticationRequest authenticationRequest)
         {
 
-            Result<AuthenticationData> authenticationDataResult = AuthenticationData.Create(
+            Result<AuthenticationData> authenticationDataResult = _factory.Create(
                 authenticationRequest.Login,
                 authenticationRequest.Password
             );

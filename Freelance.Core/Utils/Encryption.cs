@@ -11,7 +11,7 @@ namespace Freelance.Core.Utils
             byte[] valueBytes = Encoding.UTF8.GetBytes(value);
             byte[] hash = SHA256.HashData(valueBytes);
 
-            return hash;
+            return hash; 
         }
 
         public static string Encrypt(string value) => Convert.ToHexString(GetHash(value));

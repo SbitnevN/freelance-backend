@@ -57,7 +57,7 @@ namespace Freelance.DataAccess.Repositories
             {
                 return Result.Failure<Session>("Сессии не существует");
             }
-            return Result.Success(Session.Create(sessionEntity.Id, sessionEntity.UserId));
+            return Result.Success(new Session(sessionEntity.Id, sessionEntity.UserId));
         }
 
         public async Task<Result> Delete(string sessionHash)

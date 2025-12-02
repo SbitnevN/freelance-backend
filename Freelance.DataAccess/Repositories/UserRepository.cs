@@ -71,8 +71,8 @@ namespace Freelance.DataAccess.Repositories
                 .ToListAsync();
 
             User? user = users
-                .Select(u => User.Create(u.Id, u.Name, u.Description,
-                    CreateClientFile(u.Resume), CreateClientFile(u.Photo), u.Password, u.Login).Value)
+                .Select(u => new User(u.Id, u.Name, u.Description,
+                    CreateClientFile(u.Resume), CreateClientFile(u.Photo), u.Password, u.Login))
                 .FirstOrDefault(u => u?.Login == login, null);
 
             return user;
@@ -125,7 +125,42 @@ namespace Freelance.DataAccess.Repositories
                 return null;
             }
 
-            return User.Create(user.Id, user.Name, user.Description, CreateClientFile(user.Resume), CreateClientFile(user.Photo), user.Password, user.Login).Value;
+            return new User(user.Id, user.Name, user.Description, CreateClientFile(user.Resume), CreateClientFile(user.Photo), user.Password, user.Login);
+        }
+
+
+        public async Task<User?> GetById(Guid id)
+        {
+            List<UserEntity> users = await _context.Users
+                .AsNoTracking()
+                .Include(u => u.Resume)
+                .Include(u => u.Photo)
+                .ToListAsync();
+
+            UserEntity? user = users.FirstOrDefault(u => u?.Id == id, null);
+
+            if (user == null)
+            {
+                return null;
+            }
+
+            return new User(user.Id, user.Name, user.Description, CreateClientFile(user.Resume), CreateClientFile(user.Photo), user.Password, user.Login);
+        }
+
+        public async Task<List<User>> GetAll()
+        {
+            List<UserEntity> userEntities = await _context.Users
+                .AsNoTracking()
+                .Include(u => u.Resume)
+                .Include(u => u.Photo)
+                .Where(u => u.Resume != null)
+                .ToListAsync();
+
+            List<User> users = userEntities
+                .Select(u => new User(u.Id, u.Name, u.Description, CreateClientFile(u.Resume), CreateClientFile(u.Photo), u.Password, u.Login))
+                .ToList();
+
+            return users;
         }
 
         private ClientFile? CreateClientFile(ClientFileEntity? entity)

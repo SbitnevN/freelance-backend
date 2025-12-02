@@ -11,3 +11,16 @@ D:\VisualProjects\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\refint\Freela
 D:\VisualProjects\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.pdb
 D:\VisualProjects\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\ref\Freelance.Core.dll
 D:\VisualProjects\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.sourcelink.json
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\bin\Debug\net8.0\Freelance.Core.deps.json
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\bin\Debug\net8.0\Freelance.Core.dll
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\bin\Debug\net8.0\Freelance.Core.pdb
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.csproj.AssemblyReference.cache
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.AssemblyInfoInputs.cache
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.AssemblyInfo.cs
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.csproj.CoreCompileInputs.cache
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.sourcelink.json
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.dll
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\refint\Freelance.Core.dll
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\Freelance.Core.pdb
+D:\VKI\Altushka\FreelanceBackend\Freelance.Core\obj\Debug\net8.0\ref\Freelance.Core.dll

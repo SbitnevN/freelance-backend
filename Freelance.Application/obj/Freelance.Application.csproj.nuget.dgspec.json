@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj": {}
+    "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj": {}
   },
   "projects": {
-    "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj": {
+    "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj",
+        "projectUniqueName": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj",
         "projectName": "Freelance.Application",
-        "projectPath": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj",
+        "projectPath": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\Freelance.Application.csproj",
         "packagesPath": "C:\\Users\\sbitn\\.nuget\\packages\\",
-        "outputPath": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Application\\obj\\",
+        "outputPath": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Application\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\Soft\\VisualSDK\\NuGetPackages"
+        ],
         "configFilePaths": [
           "C:\\Users\\sbitn\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -28,8 +32,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj": {
-                "projectPath": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj"
+              "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj": {
+                "projectPath": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj"
               }
             }
           }
@@ -43,7 +47,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -64,21 +69,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj": {
+    "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj",
+        "projectUniqueName": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj",
         "projectName": "Freelance.Core",
-        "projectPath": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj",
+        "projectPath": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\Freelance.Core.csproj",
         "packagesPath": "C:\\Users\\sbitn\\.nuget\\packages\\",
-        "outputPath": "D:\\VisualProjects\\FreelanceBackend\\Freelance.Core\\obj\\",
+        "outputPath": "D:\\VKI\\Altushka\\FreelanceBackend\\Freelance.Core\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\Soft\\VisualSDK\\NuGetPackages"
+        ],
         "configFilePaths": [
           "C:\\Users\\sbitn\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -103,7 +112,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -146,7 +156,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

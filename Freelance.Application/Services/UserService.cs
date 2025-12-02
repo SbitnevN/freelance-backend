@@ -2,6 +2,7 @@
 using Freelance.Core.Abstraction;
 using Freelance.Core.Models;
 using Freelance.Core.Utils;
+using Freelance.Core.Сonstants;
 
 namespace Freelance.Application.Services
 {
@@ -57,14 +58,14 @@ namespace Freelance.Application.Services
 
         private Result ValidatePassword(string password)
         {
-            if (password.Length < User.MIN_PASSWORD_LENGHT)
+            if (password.Length < UserConstants.MIN_PASSWORD_LENGHT)
             {
-                return Result.Failure($"Пароль меньше {User.MIN_PASSWORD_LENGHT}");
+                return Result.Failure($"Пароль меньше {UserConstants.MIN_PASSWORD_LENGHT}");
             }
 
-            if (password.Length > User.MAX_PASSWORD_LENGHT)
+            if (password.Length > UserConstants.MAX_PASSWORD_LENGHT)
             {
-                return Result.Failure($"Пароль больше {User.MAX_PASSWORD_LENGHT}");
+                return Result.Failure($"Пароль больше {UserConstants.MAX_PASSWORD_LENGHT}");
             }
 
             return Result.Success();
@@ -90,6 +91,16 @@ namespace Freelance.Application.Services
             }
 
             return Result.Success<User>(user);
+        }
+
+        public async Task<List<User>> GetAllUsers()
+        {
+            return await _userRepository.GetAll();
+        }
+
+        public async Task<User?> GetUserById(Guid id)
+        {
+            return await _userRepository.GetById(id);
         }
     }
 }
